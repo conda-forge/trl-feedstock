@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: trl
-  version: "1.20.0"
+  version: "1.21.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/huggingface/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 6317daee0666e50882139ab12c30cee73e5b042bc146f4bbe8cc0bd2791030f7
+  sha256: bc95a4c2c0ec0f90450e15380a957f8acb99beeb1a358f6503fe2155138234f6
 
 build:
   number: 0
@@ -26,8 +26,8 @@ requirements:
     - jinja2
     - packaging >20.0
     - python >=${{ python_min }}
-    - transformers >=4.56.2
-    - accelerate >=1.11.0
+    - transformers !=5.25.0,>=4.56.2
+    - accelerate >=1.12.0
     - datasets >=4.7.0
     - pandas >=2.1.1
     - huggingface_hub >=0.34.0
